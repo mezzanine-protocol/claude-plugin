@@ -1,0 +1,11 @@
+{
+  "name": "mezzanine",
+  "displayName": "Mezzanine",
+  "version": "0.2.0",
+  "description": "Work in your Mezzanine organization from Claude: read payments, balances, contacts and your team, and prepare drafts you submit or approve from a card.",
+  "author": {
+    "name": "Mezzanine Labs",
+    "url": "https://mezzanine.xyz"
+  },
+  "license": "UNLICENSED"
+}
